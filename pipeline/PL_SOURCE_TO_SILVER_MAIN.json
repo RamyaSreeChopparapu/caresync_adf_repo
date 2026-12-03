@@ -113,7 +113,7 @@
 							}
 						},
 						{
-							"name": "Update Success status",
+							"name": "Update fail status",
 							"type": "Script",
 							"dependsOn": [
 								{
