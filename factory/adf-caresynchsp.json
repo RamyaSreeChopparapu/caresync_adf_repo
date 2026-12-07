@@ -1,0 +1,12 @@
+{
+	"name": "adf-caresynchsp",
+	"properties": {
+		"globalParameters": {
+			"email_recepient": {
+				"type": "string",
+				"value": "ramyasreeazure@gmail.com"
+			}
+		}
+	},
+	"location": "indiasouthcentral"
+}
