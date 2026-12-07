@@ -1,1 +1,14 @@
-{}
+{
+	"email_recepient": {
+		"type": "string",
+		"value": "ramyasreeazure@gmail.com"
+	},
+	"env": {
+		"type": "string",
+		"value": "DEV"
+	},
+	"logic_apps_url": {
+		"type": "string",
+		"value": "https://prod-27.indiasouthcentral.logic.azure.com:443/workflows/dfacc6115b77418fad35dd0c98924ed0/triggers/When_an_HTTP_request_is_received/paths/invoke?api-version=2016-10-01&sp=%2Ftriggers%2FWhen_an_HTTP_request_is_received%2Frun&sv=1.0&sig=Bi8Ui-Qh7PTdBqEQPZ_YYVVwC-EYPwU7Po9B5JsGZa4"
+	}
+}
